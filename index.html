@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cloud K9 — бесконечный мир для наших собак</title>
+  <meta name="description" content="Все псы попадают в рай. Мы его строим: цифровой двойник вашей собаки в бесконечном мире, где с ней можно снова встретиться. Скоро.">
+  <meta property="og:title" content="Cloud K9 — бесконечный мир для наших собак">
+  <meta property="og:description" content="Цифровой двойник вашей собаки в бесконечном мире. Скоро.">
+  <meta property="og:type" content="website">
+  <!-- Social cards need absolute URLs: change both when the site moves to its own domain. -->
+  <meta property="og:url" content="https://sbv-loop.github.io/cloud-k9-site/">
+  <meta property="og:image" content="https://sbv-loop.github.io/cloud-k9-site/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#2f72d8">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Georgian:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+
+<nav class="top" aria-label="Cloud K9">
+  <a class="mark" href="#top" aria-label="Cloud K9">
+    <svg viewBox="0 0 48 32" aria-hidden="true">
+      <path d="M6 22a15 15 0 0 1 30 0" fill="none" stroke="#e8554e" stroke-width="3" stroke-linecap="round"/>
+      <path d="M10.5 22a10.5 10.5 0 0 1 21 0" fill="none" stroke="#f2c230" stroke-width="3" stroke-linecap="round"/>
+      <path d="M15 22a6 6 0 0 1 12 0" fill="none" stroke="#4c93e0" stroke-width="3" stroke-linecap="round"/>
+      <path d="M27 30h13a6 6 0 0 0 1.2-11.9A8 8 0 0 0 26.5 20 5.2 5.2 0 0 0 27 30z" fill="#fff" stroke="#b9cfee" stroke-width="1"/>
+    </svg>
+    <span>Cloud K9</span>
+  </a>
+
+  <details class="lang">
+    <summary aria-label="Язык / Language">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.2"/><path d="M1.8 10h16.4M10 1.8c2.6 2.4 2.6 14 0 16.4M10 1.8c-2.6 2.4-2.6 14 0 16.4"/></svg>
+      <span data-lang-code>RU</span>
+    </summary>
+    <ul>
+      <li><button type="button" data-set-lang="ru" lang="ru">Русский</button></li>
+      <li><button type="button" data-set-lang="en" lang="en">English</button></li>
+      <li><button type="button" data-set-lang="es" lang="es">Español</button></li>
+      <li><button type="button" data-set-lang="fr" lang="fr">Français</button></li>
+      <li><button type="button" data-set-lang="de" lang="de">Deutsch</button></li>
+      <li><button type="button" data-set-lang="uk" lang="uk">Українська</button></li>
+      <li><button type="button" data-set-lang="ka" lang="ka">ქართული</button></li>
+    </ul>
+  </details>
+</nav>
+
+<!-- With motion on, the hero is pinned while the painting grows from a card to the whole screen. -->
+<header class="hero" id="top">
+  <div class="hero__pin">
+    <div class="hero__title">
+      <p class="pill" data-i18n="soon">Скоро</p>
+      <h1>Cloud K9</h1>
+      <p class="tagline"><span data-i18n="tag1">Все псы попадают в рай.</span> <span data-i18n="tag2">Мы его строим.</span></p>
+    </div>
+    <div class="hero__frame">
+      <img class="hero__art" src="img/hero.jpg" srcset="img/hero-1280.jpg 1280w, img/hero.jpg 1920w" sizes="100vw"
+           width="1920" height="1080" fetchpriority="high" data-i18n-alt="alt_hero"
+           alt="Рыжая собака стоит на облачном лугу, положив лапу на мяч, и смотрит, как белая собака бежит по радуге к соседнему острову.">
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="intro wrap">
+    <p data-i18n="intro">Наши собаки остаются с нами. В памяти и в бесконечном мире, который мы для них создаём.</p>
+  </section>
+
+  <section class="band band--rainbow" aria-labelledby="rainbow-title" data-scroll>
+    <div class="band__media">
+      <img class="band__art" src="img/rainbow-run.jpg" width="1920" height="1080" loading="lazy" data-i18n-alt="alt_rainbow"
+           alt="Белая собака бежит по радуге: позади неё радуга яркая, впереди едва видна.">
+    </div>
+    <div class="band__card reveal">
+      <h2 id="rainbow-title" data-i18n="rb_t">Они заслуживают большего</h2>
+      <p data-i18n="rb_p">Когда собака уходит, остаются фотографии, видео и память. Мы хотим, чтобы осталась она сама: цифровой двойник с её обликом, походкой и характером, с которым можно снова встретиться.</p>
+    </div>
+  </section>
+
+  <!-- With motion on, this block is pinned and the four steps follow one another as you scroll. -->
+  <section class="twin" id="how" aria-labelledby="twin-title">
+    <div class="twin__pin">
+      <h2 id="twin-title" class="twin__title" data-i18n="steps_title">Как это устроено</h2>
+      <ol class="twin__list">
+        <li class="twin__step">
+          <div class="twin__media">
+            <img src="img/step-photos.jpg?v=3" width="1200" height="800" loading="lazy" data-i18n-alt="alt_step1"
+                 alt="Снимки собаки на траве рядом с красным мячом.">
+          </div>
+          <div class="twin__text">
+            <p class="twin__num">1</p>
+            <h3 data-i18n="t1_t">Загрузите фото и видео</h3>
+            <p data-i18n="t1_p">Обычные снимки и ролики с телефона, в том числе старые. Чем больше ракурсов, тем точнее сходство.</p>
+          </div>
+        </li>
+        <li class="twin__step">
+          <div class="twin__media scan">
+            <img class="scan__base" src="img/card-living.jpg?v=3" width="900" height="900" loading="lazy" alt="">
+            <svg class="scan__mesh" aria-hidden="true">
+              <defs>
+                <pattern id="mesh" width="44" height="38" patternUnits="userSpaceOnUse">
+                  <path d="M0 0H44M0 0L22 38L44 0M0 38H44" fill="none" stroke="#7fe3ff" stroke-width="1" stroke-opacity="0.6"/>
+                  <circle cx="0" cy="0" r="1.7" fill="#c6f6ff"/><circle cx="44" cy="0" r="1.7" fill="#c6f6ff"/><circle cx="22" cy="38" r="1.7" fill="#c6f6ff"/>
+                </pattern>
+              </defs>
+              <rect width="100%" height="100%" fill="url(#mesh)"/>
+            </svg>
+            <img class="scan__color" src="img/card-living.jpg?v=3" width="900" height="900" loading="lazy" data-i18n-alt="alt_scan"
+                 alt="3D-модель собаки: она поворачивается, пока по ней проходит линия сканирования.">
+            <div class="scan__line" aria-hidden="true"></div>
+            <p class="scan__hud" data-scan-hud aria-hidden="true">
+              <span class="scan__run"><span data-i18n="hud">Сканирование</span> <b data-scan-pct>0%</b></span>
+              <span class="scan__done" data-i18n="hud_done">3D-модель готова</span>
+            </p>
+          </div>
+          <div class="twin__text">
+            <p class="twin__num">2</p>
+            <h3 data-i18n="t2_t">Мы сканируем собаку</h3>
+            <p data-i18n="t2_p">По снимкам строим её 3D-модель: окрас, сложение, морду, походку. Так появляется цифровой двойник.</p>
+          </div>
+        </li>
+        <li class="twin__step">
+          <div class="twin__media">
+            <img src="img/step-study.jpg?v=3" width="1200" height="800" loading="lazy" data-i18n-alt="alt_step2"
+                 alt="Лист этюдов: собака стоит, бежит рысью, играет и сидит.">
+          </div>
+          <div class="twin__text">
+            <p class="twin__num">3</p>
+            <h3 data-i18n="t3_t">Расскажите, какая она</h3>
+            <p data-i18n="t3_p">Характер и повадки: что любит, чего боится, как здоровается, где спит. Двойник ведёт себя так же.</p>
+          </div>
+        </li>
+        <li class="twin__step">
+          <div class="twin__media">
+            <img src="img/step-arrive.jpg?v=3" width="1200" height="800" loading="lazy" data-i18n-alt="alt_step3"
+                 alt="Собака сходит с облачной тропы на луг, две собаки идут ей навстречу.">
+          </div>
+          <div class="twin__text">
+            <p class="twin__num">4</p>
+            <h3 data-i18n="t4_t">Встречайтесь снова</h3>
+            <p data-i18n="t4_p">У собаки появляется свой уголок бесконечного мира. Приходите к ней: зовите, играйте, гуляйте вместе.</p>
+          </div>
+        </li>
+      </ol>
+      <div class="twin__dots" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+    </div>
+  </section>
+
+  <section class="meet wrap" aria-labelledby="meet-title">
+    <h2 id="meet-title" class="reveal" data-i18n="meet_t">Не просто память. Встреча.</h2>
+    <p class="meet__lede reveal" data-i18n="meet_p">Цифровой двойник — не фотография в рамке. Он двигается, откликается и ведёт себя как ваша собака.</p>
+    <div class="meet__grid">
+      <article class="tile reveal">
+        <img src="img/card-living.jpg?v=3" width="900" height="900" loading="lazy" data-i18n-alt="alt_card1" alt="Портрет собаки на лугу.">
+        <div class="tile__body">
+          <h3 data-i18n="m1_t">Позовите по имени</h3>
+          <p data-i18n="m1_p">Она услышит и прибежит, как раньше.</p>
+        </div>
+      </article>
+      <article class="tile tile--play reveal">
+        <img src="img/world-1280.jpg" width="1280" height="720" loading="lazy" data-i18n-alt="alt_world"
+             alt="Облачные острова с лугами уходят до горизонта; собаки играют, одна бежит по радуге.">
+        <div class="tile__body">
+          <h3 data-i18n="m2_t">Играйте вместе</h3>
+          <p data-i18n="m2_p">Бросьте мяч, пройдитесь по лугу, посидите рядом.</p>
+        </div>
+      </article>
+      <article class="tile reveal">
+        <img src="img/card-rainbow.jpg" width="900" height="900" loading="lazy" data-i18n-alt="alt_card2" alt="Портрет белой собаки на фоне неба с дугой радуги.">
+        <div class="tile__body">
+          <h3 data-i18n="m3_t">Она не одна</h3>
+          <p data-i18n="m3_p">Её встречают другие собаки, которые тоже ушли. Им есть с кем играть.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="cards" aria-labelledby="cards-title">
+    <div class="wrap">
+      <div class="cards__head reveal">
+        <h2 id="cards-title" data-i18n="cards_t">У каждого двойника своя история</h2>
+        <p data-i18n="cards_p">Имя, годы, характер, любимые вещи. Так её узнают те, кто встретит её в мире.</p>
+      </div>
+      <div class="cards__grid">
+        <article class="dog dog--rainbow reveal">
+          <img src="img/card-rainbow.jpg" width="900" height="900" loading="lazy" data-i18n-alt="alt_card2"
+               alt="Портрет белой собаки на фоне неба с дугой радуги.">
+          <div class="dog__body">
+            <h3 data-i18n="d2_name">Буран</h3>
+            <p class="dog__meta" data-i18n="d2_meta">гончая · 2009–2023 · на радуге</p>
+            <dl>
+              <div><dt data-i18n="l_char">Характер</dt><dd data-i18n="d2_char">упрямый, верный, всегда впереди</dd></div>
+              <div><dt data-i18n="l_loves">Любит</dt><dd data-i18n="d2_loves">долгие прогулки и первый снег</dd></div>
+            </dl>
+          </div>
+        </article>
+        <article class="dog dog--rainbow reveal">
+          <img src="img/card-living.jpg?v=3" width="900" height="900" loading="lazy" data-i18n-alt="alt_card1"
+               alt="Портрет собаки на лугу.">
+          <div class="dog__body">
+            <h3 data-i18n="d1_name">Тейлик</h3>
+            <p class="dog__meta" data-i18n="d1_meta">доберман · на радуге</p>
+            <dl>
+              <div><dt data-i18n="l_char">Характер</dt><dd data-i18n="d1_char">здоровается со всеми первым</dd></div>
+              <div><dt data-i18n="l_loves">Любит</dt><dd data-i18n="d1_loves">красный мяч, лужи, тень под деревом</dd></div>
+            </dl>
+          </div>
+        </article>
+        <article class="dog dog--rainbow reveal">
+          <img src="img/card-shepherd.jpg" width="900" height="900" loading="lazy" data-i18n-alt="alt_card3"
+               alt="Портрет немецкой овчарки на лугу.">
+          <div class="dog__body">
+            <h3 data-i18n="d3_name">Дик</h3>
+            <p class="dog__meta" data-i18n="d3_meta">немецкая овчарка · на радуге</p>
+            <dl>
+              <div><dt data-i18n="l_char">Характер</dt><dd data-i18n="d3_char">строгий с виду, ласковый дома</dd></div>
+              <div><dt data-i18n="l_loves">Любит</dt><dd data-i18n="d3_loves">носить палки, сторожить двор, когда чешут за ухом</dd></div>
+            </dl>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band--world" aria-labelledby="world-title" data-scroll>
+    <div class="band__media">
+      <img class="band__art" src="img/world.jpg" srcset="img/world-1280.jpg 1280w, img/world.jpg 1920w" sizes="100vw"
+           width="1920" height="1080" loading="lazy" data-i18n-alt="alt_world"
+           alt="Облачные острова с лугами уходят до горизонта; собаки играют, одна бежит по радуге.">
+    </div>
+    <div class="band__card reveal">
+      <h2 id="world-title" data-i18n="world_t">Бесконечный мир</h2>
+      <p data-i18n="world_p">Каждая собака получает свой уголок мира. Чем больше собак, тем бесконечнее он становится.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="closing" data-scroll>
+  <img class="closing__art" src="img/sky-footer.jpg" width="1920" height="823" loading="lazy" alt="">
+  <div class="closing__text">
+    <p class="closing__soon" data-i18n="soon">Скоро</p>
+    <p class="closing__line" data-i18n="closing">Давайте создадим рай для наших псов. Пусть и виртуальный.</p>
+    <p class="closing__mark">Cloud K9</p>
+  </div>
+</footer>
+
+<script src="site.js?v=3" defer></script>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+<script type="module" src="dog3d.js?v=2"></script>
+</body>
+</html>
